@@ -4,8 +4,9 @@
 
 O Gerenciador de Tarefas mostra que o disco C: está em 100%. O ProcessAnalyser mostra **quem** está causando isso:
 
-> **C: está 92% ocupado**
-> Principal causa: powershell (PID 36736), com 39% do tempo de disco. Arquivo mais acessado: `C:\...\carga-teste.bin`
+![ProcessAnalyser mostrando o disco C: 92% ocupado, com o processo e o arquivo responsáveis](Assets/screenshot.png)
+
+*Exemplo com uma carga de teste: o disco C: está 92% ocupado, e o app aponta o processo `powershell` e o arquivo `arquivo-de-teste.bin` como causa.*
 
 ## Download
 
@@ -81,7 +82,7 @@ dotnet publish -p:PublishProfile=win-x64
 ```
 Collector/   Coleta de dados: ETW, contadores, processos e hardware
 Analysis/    Ranking, diagnóstico, explicações dos processos e relatório
-Assets/      Ícone
+Assets/      Ícone e captura de tela
 publish/     Executável pronto para download
 ```
 
