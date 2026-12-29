@@ -1,0 +1,29 @@
+# Saída de compilação
+bin/
+obj/
+*.binlog
+
+# Configurações locais do Visual Studio, Rider e VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Configurações locais do Claude Code
+.claude/settings.local.json
+
+# Resultados de teste, logs e temporários
+TestResults/
+*.log
+*.tmp
+*.etl
+*.dmp
+
+# Arquivos do Windows
+Thumbs.db
+Desktop.ini
+
+# A pasta publish/ é versionada de propósito: contém o executável para download.
+# Só os símbolos de depuração ficam de fora.
+publish/*.pdb
